@@ -16,4 +16,4 @@ As mentioned at [README.md](https://github.com/Javinator9889/pyGle/blob/master/R
 
 Also, *pyGle* aims to be **as simple as possible**, so as you can read at the following pages, the methods are defined a way is so simple to remember them and what they are going to do.
 
-[Index](https://github.com/Javinator9889/pyGle/wiki)    -    [Next page >>>]()
+[Index](https://github.com/Javinator9889/pyGle/wiki)    -    [Next page >>>](https://github.com/Javinator9889/pyGle/wiki/Installation)
