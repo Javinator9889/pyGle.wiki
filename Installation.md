@@ -62,3 +62,5 @@ As usual, you have the [pip](https://pypi.org/project/pip/) mode or the
     cd pyGle
     sudo python3 setup.py install
     ```
+
+[<<< Previous page](https://github.com/Javinator9889/pyGle/wiki/Motivation) - [Next page >>>]()
