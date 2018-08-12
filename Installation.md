@@ -63,4 +63,4 @@ As usual, you have the [pip](https://pypi.org/project/pip/) mode or the
     sudo python3 setup.py install
     ```
 
-[<<< Previous page](https://github.com/Javinator9889/pyGle/wiki/Motivation) - [Next page >>>]()
+[<<< Previous page](https://github.com/Javinator9889/pyGle/wiki/Motivation) - [Next page >>>](https://github.com/Javinator9889/pyGle/wiki/Start-scrapping)
