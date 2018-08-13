@@ -1,3 +1,16 @@
-Welcome to the pyGle wiki! - We are working on it 💃 
+Welcome to the pyGle wiki! - Use the following index for navigating through it. Also you have all the available pages at the right side.
 
-`HERE WILL GO THE INDEX`
+## [INDEX](https://github.com/Javinator9889/pyGle/wiki)
+### [1. Motivation](https://github.com/Javinator9889/pyGle/wiki/1.-Motivation)
+### [2. Installation](https://github.com/Javinator9889/pyGle/wiki/2.-Installation)
+### [3. Start scrapping](https://github.com/Javinator9889/pyGle/wiki/3.-Start-scrapping)
+### [4. Methods](https://github.com/Javinator9889/pyGle/wiki/4.-Methods)
+### [5. Search delimiters - Google Search](https://github.com/Javinator9889/pyGle/wiki/5.-Search-delimiters)
+#### [5.1. Google News](https://github.com/Javinator9889/pyGle/wiki/5.1.-Google-News)
+#### [5.2. Google Images](https://github.com/Javinator9889/pyGle/wiki/5.2.-Google-Images)
+#### [5.3. Google Videos](https://github.com/Javinator9889/pyGle/wiki/5.3.-Google-Videos)
+#### [5.4. Google Patents](https://github.com/Javinator9889/pyGle/wiki/5.4.-Google-Patents)
+#### [5.5. Google Shops](https://github.com/Javinator9889/pyGle/wiki/5.5.-Google-Shops)
+#### [5.6. Google Books](https://github.com/Javinator9889/pyGle/wiki/5.6.-Google-Books)
+### [6. Classes](https://github.com/Javinator9889/pyGle/wiki/6.-Classes)
+### [7. Handling exceptions](https://github.com/Javinator9889/pyGle/wiki/7.-Exceptions)
